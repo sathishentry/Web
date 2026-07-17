@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sathish Kumar R | GCP & AI Solutions Architect Portfolio</title>
+    <meta name="description" content="Professional portfolio and resume of Sathish Kumar R. 14+ years in BFSI data analytics, Google Cloud Professional Architect, ML Engineer, and Data Engineer.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Decorative Glows -->
+    <div class="bg-gradient-glow bg-glow-1" aria-hidden="true"></div>
+    <div class="bg-gradient-glow bg-glow-2" aria-hidden="true"></div>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="brand-logo" id="header-brand-logo">
+                <span class="logo-accent">Sathish</span> Kumar R
+            </a>
+            
+            <nav class="main-nav" id="main-navigation">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#badges-workspace" class="nav-link">Certifications</a>
+                <a href="#competencies" class="nav-link">Skills</a>
+                <a href="#awards" class="nav-link">Awards</a>
+            </nav>
+
+            <div class="header-right">
+                <div class="badge-counter" id="badge-total-counter">
+                    <i class="fa-solid fa-award"></i>
+                    <span id="counter-value">0</span> Badges
+                </div>
+                <a href="https://www.credly.com/users/sathishentry" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="btn-credly-profile">
+                    <i class="fa-solid fa-square-arrow-up-right"></i> Verify on Credly
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero / About Section -->
+        <section class="hero-section" id="about">
+            <div class="hero-layout">
+                <!-- Left: Text Content -->
+                <div class="hero-content">
+                    <div class="status-badge" id="availability-status">
+                        <span class="pulse-dot"></span> GCP Cloud Architect &amp; ML Ops Expert | 14+ Years Experience
+                    </div>
+                    <h1 class="hero-title"><span class="gradient-text">Cloud &amp; Generative AI</span> Solutions Architect</h1>
+                    <p class="hero-subtitle">
+                        Seasoned data analytics professional specializing in designing and deploying cloud-native architectures, enterprise data platforms, ML workflows, and conversational AI agents. Awarded HSBC <strong>"Pinnacle Performer"</strong>.
+                    </p>
+
+                    <!-- Contact Links Row -->
+                    <div class="hero-contact-row" id="contact-details">
+                        <a href="mailto:sathishentry@gmail.com" class="contact-pill"><i class="fa-solid fa-envelope"></i> sathishentry@gmail.com</a>
+                        <a href="tel:+919710042800" class="contact-pill"><i class="fa-solid fa-phone"></i> +91 97100 42800</a>
+                        <a href="https://www.linkedin.com/in/sathishentry/" target="_blank" rel="noopener noreferrer" class="contact-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                        <span class="contact-pill"><i class="fa-solid fa-location-dot"></i> Bangalore, India</span>
+                    </div>
+
+                    <!-- Quick Stats Grid -->
+                    <div class="stats-grid" id="portfolio-quick-stats">
+                        <div class="stat-card">
+                            <div class="stat-num" id="stat-certs-count">3</div>
+                            <div class="stat-label">Core GCP Professional Certifications</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num" id="stat-badges-count">48</div>
+                            <div class="stat-label">Technical Skill Badges</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num" id="stat-experience-years">14+</div>
+                            <div class="stat-label">Years of Industry Experience</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Profile Photo -->
+                <div class="hero-photo-wrapper" id="hero-profile-photo">
+                    <div class="hero-photo-ring">
+                        <img
+                            src="profile.jpg"
+                            alt="Sathish Kumar R – GCP Cloud & AI Solutions Architect"
+                            class="hero-photo"
+                            loading="eager"
+                        />
+                    </div>
+                    <div class="hero-photo-badge">
+                        <i class="fa-brands fa-google" aria-hidden="true"></i> GCP Certified
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlights Row (Core Certifications) -->
+        <section class="highlights-section" id="core-certifications-highlights">
+            <h2 class="section-title"><i class="fa-solid fa-shield-halved accent-color"></i> Core Professional Credentials</h2>
+            <div class="highlights-grid" id="core-certs-grid">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section class="experience-section" id="experience">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-briefcase accent-color"></i> Professional Experience</h2>
+                <p class="section-subtitle">A timeline of my career history in BFSI data analytics and cloud solutions.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <!-- Job 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Senior Consultant</h3>
+                                <span class="job-company">Lloyds Banking Group (TCS)</span>
+                            </div>
+                            <span class="job-duration">Feb 2025 – Present</span>
+                        </div>
+                        <div class="job-body">
+                            <ul>
+                                <li>Built a robust analytics platform on Google Cloud to support retail business intelligence and data-driven decision-making.</li>
+                                <li>Integrated diverse data sources to streamline bank operations and centralize insights across sales, inventory, and customer engagement.</li>
+                                <li>Engineered high-throughput real-time and batch data pipelines using <strong>BigQuery</strong>, <strong>Cloud Storage</strong>, and <strong>Dataflow</strong>.</li>
+                                <li>Developed interactive dashboards in <strong>Looker</strong> and <strong>Data Studio</strong> tailored for executive and operations teams.</li>
+                                <li>Optimized cloud resource usage focusing on scalability, security, and cost-efficiency using GCP architectural best practices.</li>
+                            </ul>
+                            <div class="job-tags">
+                                <span class="job-tag">Google Cloud</span>
+                                <span class="job-tag">BigQuery</span>
+                                <span class="job-tag">Dataflow</span>
+                                <span class="job-tag">Looker</span>
+                                <span class="job-tag">BI</span>
+                                <span class="job-tag">ETL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Assistant Vice President</h3>
+                                <span class="job-company">HSBC</span>
+                            </div>
+                            <span class="job-duration">May 2019 – Jan 2025</span>
+                        </div>
+                        <div class="job-body">
+                            <p class="job-summary">Engaged with senior stakeholders in the Banking Domain to craft advanced statistical models, analyze channel interactions, and engineer secure data warehouses.</p>
+                            <ul>
+                                <li>Led efforts in the <strong>Global Customer Profitability (CTA8) Program</strong>, designing architectural solutions for three major international markets.</li>
+                                <li>Spearheaded a technical team developing cloud-native applications using GCP (Pub/Sub, Cloud SQL, BigQuery, Cloud Spanner, Dataproc, Dataflow, and Compute Engine).</li>
+                                <li>Implemented an <strong>Alteryx-based data warehouse</strong> to optimize Channel Data Analytics, yielding a significant increase in operational efficiency.</li>
+                                <li>Devised AI/ML products utilizing <strong>TensorFlow</strong> and <strong>Vertex AI</strong>, including payment processing models and fraud analytics.</li>
+                                <li>Implemented data governance and security checking frameworks, ensuring compliance with banking regulations and data safety standards.</li>
+                                <li>Created dashboards and business layer presentations in <strong>QlikSense</strong>, <strong>QlikView</strong>, and <strong>Tableau</strong>.</li>
+                            </ul>
+                            <div class="job-tags">
+                                <span class="job-tag">GCP</span>
+                                <span class="job-tag">Alteryx</span>
+                                <span class="job-tag">TensorFlow</span>
+                                <span class="job-tag">SAS</span>
+                                <span class="job-tag">Tableau</span>
+                                <span class="job-tag">QlikSense</span>
+                                <span class="job-tag">Fraud Analytics</span>
+                                <span class="job-tag">Data Governance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Consultant</h3>
+                                <span class="job-company">Capco Technologies (Royal Bank of Canada)</span>
+                            </div>
+                            <span class="job-duration">Apr 2018 – May 2019</span>
+                        </div>
+                        <div class="job-body">
+                            <ul>
+                                <li>Managed and optimized salesbook, RFQ, and GTM (Go-to-Market) trades-related analytics dashboards for RBC.</li>
+                                <li>Tracked and reported critical key performance indicators (KPIs) to executive management.</li>
+                                <li>Drove strategic initiatives and process improvements resulting in increased sales performance and operational efficiency.</li>
+                                <li>Led technical recruitment and conducted training/onboarding sessions for new consultants.</li>
+                            </ul>
+                            <div class="job-tags">
+                                <span class="job-tag">Dashboard Management</span>
+                                <span class="job-tag">BFSI</span>
+                                <span class="job-tag">Process Optimization</span>
+                                <span class="job-tag">KPI Reporting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Associate</h3>
+                                <span class="job-company">Cognizant Technology Solutions</span>
+                            </div>
+                            <span class="job-duration">Jun 2011 – Apr 2018</span>
+                        </div>
+                        <div class="job-body">
+                            <ul>
+                                <li>Collaborated with senior developers to construct enterprise ETL (Extract, Transform, Load) pipelines for data integration.</li>
+                                <li>Engineered various QlikView objects (charts, Pivot Tables, calendar components, containers) and applied incremental load strategies.</li>
+                                <li>Exhibited hands-on expertise in Set Analysis, **BASE SAS**, SAS/ACCESS, SAS/MACROS, SAS/SQL, and SAS/PROCEDURES.</li>
+                                <li>Established developer environments, set up database connections, and maintained codebase alignment with client LLD (Low-Level Design) specifications.</li>
+                            </ul>
+                            <div class="job-tags">
+                                <span class="job-tag">SAS Programming</span>
+                                <span class="job-tag">QlikView</span>
+                                <span class="job-tag">ETL</span>
+                                <span class="job-tag">SQL</span>
+                                <span class="job-tag">Data Warehousing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Credentials, Search & Filter Sidebar -->
+        <section class="workspace-section" id="badges-workspace">
+            <div class="workspace-header">
+                <h2 class="section-title"><i class="fa-solid fa-tags accent-color"></i> Interactive Skills & Credentials Grid</h2>
+                <p class="section-subtitle">Search, filter, or explore by specific skills. Click any card to see details.</p>
+            </div>
+
+            <div class="workspace-layout">
+                <!-- Sidebar Controls -->
+                <aside class="controls-sidebar">
+                    <!-- Search Box -->
+                    <div class="control-group glass-panel">
+                        <label for="search-input" class="control-label">
+                            <i class="fa-solid fa-magnifying-glass"></i> Search Credentials
+                        </label>
+                        <div class="search-wrapper">
+                            <input type="text" id="search-input" placeholder="e.g. Vertex AI, Dataflow, IAM..." autocomplete="off">
+                            <button id="search-clear-btn" aria-label="Clear search" class="hidden-element">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Category Filters -->
+                    <div class="control-group glass-panel">
+                        <span class="control-label"><i class="fa-solid fa-filter"></i> Category Filter</span>
+                        <div class="filter-buttons" id="category-filters-container">
+                            <button class="filter-btn active" data-filter="all" id="filter-all">
+                                <span class="btn-text">All Credentials</span>
+                                <span class="filter-count" id="count-all">0</span>
+                            </button>
+                            <button class="filter-btn" data-filter="certifications" id="filter-certifications">
+                                <span class="btn-text">Professional Certifications</span>
+                                <span class="filter-count" id="count-certs">0</span>
+                            </button>
+                            <button class="filter-btn" data-filter="genai" id="filter-genai">
+                                <span class="btn-text">Generative AI & Agents</span>
+                                <span class="filter-count" id="count-genai">0</span>
+                            </button>
+                            <button class="filter-btn" data-filter="data" id="filter-data">
+                                <span class="btn-text">Data Engineering & Analytics</span>
+                                <span class="filter-count" id="count-data">0</span>
+                            </button>
+                            <button class="filter-btn" data-filter="infra" id="filter-infra">
+                                <span class="btn-text">Cloud Infrastructure & Security</span>
+                                <span class="filter-count" id="count-infra">0</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Skills Cloud -->
+                    <div class="control-group glass-panel">
+                        <div class="skills-cloud-header">
+                            <span class="control-label"><i class="fa-solid fa-brain"></i> Filter by Skill Tag</span>
+                            <button id="clear-skill-filter" class="text-btn hidden-element">Clear</button>
+                        </div>
+                        <div class="skills-cloud-container">
+                            <div class="skills-cloud" id="skills-cloud-tags">
+                                <!-- Dynamically loaded skills -->
+                            </div>
+                            <button id="toggle-skills-btn" class="toggle-skills-btn">
+                                Show All Skills <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Grid of Badges -->
+                <div class="badges-grid-container">
+                    <!-- Active filters status bar -->
+                    <div class="active-filters-bar hidden-element" id="active-filters-info">
+                        <span class="filters-summary-text" id="filters-summary-text">Showing filtered results</span>
+                        <button id="reset-all-filters-btn" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-rotate-left"></i> Reset Filters
+                        </button>
+                    </div>
+
+                    <!-- Main Grid -->
+                    <div class="badges-grid" id="badges-cards-grid">
+                        <!-- Dynamically populated badge cards -->
+                    </div>
+
+                    <!-- Empty State -->
+                    <div class="empty-state-container hidden-element" id="empty-state">
+                        <i class="fa-solid fa-triangle-exclamation empty-icon"></i>
+                        <h3>No Badges Found</h3>
+                        <p>No credentials match your search term or selected filters. Try broadening your terms or resetting filters.</p>
+                        <button id="empty-reset-btn" class="btn btn-primary">
+                            <i class="fa-solid fa-rotate-left"></i> Reset All Filters
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Proficiencies & Competencies -->
+        <section class="competencies-section" id="competencies">
+            <h2 class="section-title"><i class="fa-solid fa-laptop-code accent-color"></i> Technical Proficiencies</h2>
+            <div class="competencies-grid">
+                <div class="competency-card glass-panel">
+                    <h3><i class="fa-solid fa-cloud"></i> Cloud Platforms</h3>
+                    <div class="competency-list">
+                        <span>Google Cloud (BigQuery, Pub/Sub, Dataflow, Cloud SQL, Spanner, Dataproc, GCE)</span>
+                        <span>Snowflake Data Cloud</span>
+                        <span>Azure (Foundations)</span>
+                    </div>
+                </div>
+                <div class="competency-card glass-panel">
+                    <h3><i class="fa-solid fa-code"></i> Languages & Tools</h3>
+                    <div class="competency-list">
+                        <span>Python (Data analysis & scripting)</span>
+                        <span>SAS (Base, Access, Macros, SQL, Procedures)</span>
+                        <span>Alteryx Designer</span>
+                        <span>SQL (Query optimization & modeling)</span>
+                        <span>Airflow / Cloud Composer</span>
+                    </div>
+                </div>
+                <div class="competency-card glass-panel">
+                    <h3><i class="fa-solid fa-chart-line"></i> Data Visualization</h3>
+                    <div class="competency-list">
+                        <span>Looker / LookerML</span>
+                        <span>Tableau Desktop</span>
+                        <span>QlikSense & QlikView</span>
+                        <span>Google Data Studio</span>
+                    </div>
+                </div>
+                <div class="competency-card glass-panel">
+                    <h3><i class="fa-solid fa-gears"></i> Core Competencies</h3>
+                    <div class="competency-list">
+                        <span>Machine Learning & MLOps (TensorFlow, Vertex AI)</span>
+                        <span>Generative AI Agents (CX Agent Studio, ADK, Gemini)</span>
+                        <span>Data Quality & Cloud Data Governance</span>
+                        <span>Agile Development, SDLC, Risk Management</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Awards & Education -->
+        <section class="awards-section" id="awards">
+            <div class="awards-layout">
+                <!-- Left: Awards -->
+                <div class="awards-column">
+                    <h2 class="section-title"><i class="fa-solid fa-trophy accent-color"></i> Honors & Awards</h2>
+                    <div class="awards-list">
+                        <div class="award-item glass-panel">
+                            <div class="award-icon"><i class="fa-solid fa-star"></i></div>
+                            <div>
+                                <h4 class="award-title">Pinnacle Performer</h4>
+                                <p class="award-meta">HSBC | Apr 2022</p>
+                                <p class="award-desc">Recognized for outstanding delivery, process optimization, and analytics excellence exceeding organizational expectations.</p>
+                            </div>
+                        </div>
+                        <div class="award-item glass-panel">
+                            <div class="award-icon"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <h4 class="award-title">Spot of the Year Award</h4>
+                                <p class="award-meta">Cognizant Technology Solutions | Dec 2017</p>
+                            </div>
+                        </div>
+                        <div class="award-item glass-panel">
+                            <div class="award-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <div>
+                                <h4 class="award-title">Associate of the Quarter (multiple)</h4>
+                                <p class="award-meta">Cognizant Technology Solutions | 2013 - 2017</p>
+                                <p class="award-desc">Awarded EIM Awesomist (May '14), Quick Learner (Jun '13), and Associate of the Quarter (Dec '16, Mar '17).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Education -->
+                <div class="education-column">
+                    <h2 class="section-title"><i class="fa-solid fa-graduation-cap accent-color"></i> Education</h2>
+                    <div class="education-card glass-panel">
+                        <span class="education-date">Graduated: 2010</span>
+                        <h3 class="education-degree">Bachelor of Engineering (B.E.)</h3>
+                        <h4 class="education-major">Electronics and Communication Engineering</h4>
+                        <p class="education-school">SKR Engineering College, Anna University</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Detail Modal -->
+    <div class="modal-overlay hidden-element" id="badge-detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-badge-name">
+        <div class="modal-content glass-panel">
+            <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-left">
+                    <img id="modal-badge-img" src="" alt="Badge Image" class="modal-badge-image">
+                </div>
+                <div class="modal-right">
+                    <span class="modal-issuer" id="modal-badge-issuer">Google Cloud</span>
+                    <h3 class="modal-title" id="modal-badge-name">Badge Name</h3>
+                    
+                    <div class="modal-meta-row">
+                        <div class="modal-meta-item">
+                            <span class="meta-label">Issued:</span>
+                            <span class="meta-value" id="modal-badge-issued">Date</span>
+                        </div>
+                        <div class="modal-meta-item" id="modal-expiry-container">
+                            <span class="meta-label">Expires:</span>
+                            <span class="meta-value" id="modal-badge-expires">Date</span>
+                        </div>
+                    </div>
+
+                    <p class="modal-description" id="modal-badge-description">
+                        Detailed description of the certification or skill badge.
+                    </p>
+
+                    <div class="modal-skills-section">
+                        <span class="modal-section-label"><i class="fa-solid fa-award"></i> Validated Skills</span>
+                        <div class="modal-skills-list" id="modal-badge-skills">
+                            <!-- Skill tags injected here -->
+                        </div>
+                    </div>
+
+                    <div class="modal-actions">
+                        <a href="" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-credly-url">
+                            <i class="fa-solid fa-square-arrow-up-right"></i> Verify Credential
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; 2026 Sathish Kumar R. Built using Credly Badges & Resume.</p>
+            <div class="footer-links">
+                <a href="mailto:sathishentry@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+                <a href="https://www.linkedin.com/in/sathishentry/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <a href="https://www.credly.com/users/sathishentry" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-award"></i> Credly</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="badges-data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
